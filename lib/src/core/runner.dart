@@ -59,6 +59,7 @@ class TuiRunner {
   ///
   /// Throws exceptions if terminal setup fails or other critical errors occur.
   Future<void> run() async {
+    await _dispose();
     var ctx = TuiContext(terminal);
     List<String>? lastVisible;
     List<String>? lastStyled;
